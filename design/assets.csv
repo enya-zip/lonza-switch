@@ -1,0 +1,5 @@
+id,role,type,description,size/ratio,style line ref,source
+cover-a,launch cover candidate,image,Science workshop switching illustration,3:2,style-lonza-switch-v1,generate
+cover-b,launch cover candidate,image,Alternative science arcade illustration,3:2,style-lonza-switch-v1,generate
+interface,interactive exact game shapes,vector,Authored accessible symbols pipes gauges parcels and scene cards,responsive,style-lonza-switch-v1,authored
+sounds,feedback,audio,User-enabled synthesized short tones,procedural,style-lonza-switch-v1,authored
